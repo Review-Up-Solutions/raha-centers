@@ -118,10 +118,21 @@ export async function generateMetadata({ params }) {
     };
   }
 
+  const description = post.content.replace(/<[^>]*>/g, "").substring(0, 160);
+
   return {
     title: `${post.title} - مراكز الراحة`,
-    description: post.content.replace(/<[^>]*>/g, "").substring(0, 160),
+    description,
     keywords: `${post.category}, ${post.title}, مراكز الراحة, سبا`,
+    alternates: {
+      canonical: `/blog/${params.slug}`,
+    },
+    openGraph: {
+      title: `${post.title} - مراكز الراحة`,
+      description,
+      url: `/blog/${params.slug}`,
+      type: "article",
+    },
   };
 }
 

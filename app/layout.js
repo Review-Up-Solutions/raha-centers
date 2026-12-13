@@ -29,14 +29,11 @@ export const metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://rahatispa.sa"),
-  alternates: {
-    canonical: "/",
-  },
+  metadataBase: new URL("https://www.rahacenters.com"),
   openGraph: {
-    title: "مراكز الراحة - أفضل سبا رجالي",
+    title: "مركز مساج رجالي بالرياض وحمام مغربي | مراكز الراحة",
     description: "اكتشف عالم الاسترخاء مع أفضل خدمات المساج والحمام المغربي والعناية بالبشرة للرجال",
-    url: "https://rahatispa.sa",
+    url: "https://www.rahacenters.com",
     siteName: "مراكز الراحة",
     locale: "ar_SA",
     type: "website",
